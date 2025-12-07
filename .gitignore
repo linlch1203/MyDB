@@ -1,0 +1,23 @@
+# System files
+.DS_Store
+**/.DS_Store
+
+# Build artifacts
+Build/bin/
+**/*.o
+**/*.os
+Build/.sconsign.dblite
+
+# Database files
+*.bin
+
+# Output files
+query_results.txt
+my_output.txt
+join_output.txt
+*.out
+
+# Temporary files
+temp*
+*.swp
+Build/TPC-H/*.tbl
